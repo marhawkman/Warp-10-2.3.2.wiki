@@ -7,4 +7,5 @@ List of planned features:
 
 4: the space based labs being changed to sector wide so they can actually work when in orbit of a planet
 
+5: make starbase version of new weapon mounts.  maybe rebalance in general
 other fixes?
